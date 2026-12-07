@@ -1,0 +1,21 @@
+{
+  "tarih": "7 Aralık 2026 Pazartesi",
+  "maclar": [
+    {"lig": "Süper Lig", "saat": "20.00", "ev": "Kasımpaşa", "dep": "Göztepe",
+     "satirlar": [["Lig sırası", "8.", "10."]],
+     "baslik": "Tabloda komşu iki takım",
+     "yorum": "8. ile 10. karşılaşıyor. Bu maç için olasılık verisi bulunmadığından tahmin vermiyoruz."},
+    {"lig": "Serie A", "saat": "20.30", "ev": "Venezia", "dep": "Sassuolo", "p": [40.8, 28.9, 30.3],
+     "satirlar": [["Lig sırası", "20.", "17."], ["Puan", "7", "9"], ["G-B-M", "2-1-10", "2-3-8"]],
+     "baslik": "Venezia hafif önde",
+     "yorum": "Dipte puan savaşı. Ev sahibi bir adım önde ama fark küçük, günün en belirsiz maçı."},
+    {"lig": "Serie A", "saat": "22.45", "ev": "Fiorentina", "dep": "Cagliari", "p": [55.8, 24.3, 19.9],
+     "satirlar": [["Lig sırası", "16.", "12."], ["Puan", "9", "16"], ["G-B-M", "2-3-8", "5-1-7"]],
+     "baslik": "Favori Fiorentina, tablo tersini söylüyor",
+     "yorum": "Olasılıklar ev sahibinden yana, ama Cagliari 7 puan önde. Sürprize açık."},
+    {"lig": "La Liga", "saat": "23.00", "ev": "Sevilla", "dep": "Málaga", "p": [66.4, 20.1, 13.5],
+     "satirlar": [["Lig sırası", "5.", "20."], ["Puan", "22", "5"], ["G-B-M", "6-4-4", "0-5-9"]],
+     "baslik": "Günün en net favorisi Sevilla",
+     "yorum": "Málaga 14 maçta hiç kazanamadı. Yine de üçte bir ihtimalle Sevilla kazanamıyor."}
+  ]
+}
